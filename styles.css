@@ -1,0 +1,290 @@
+
+body {
+    background-image: url('backgrounds.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    position: relative;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    background-color: aliceblue;
+    
+
+
+}
+
+.card{
+    border: 5px solid rgb(22, 15, 15);
+    padding-left:12px;
+    flex-basis: 32%;
+    display:flex;
+flex-direction: column;
+}
+.position{
+    position:sticky;
+    top:0%;
+}
+nav{
+    background-color: rgb(102, 102, 239);
+    width: fit-content;
+    margin-left:40%;
+
+    
+
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    
+
+}
+nav ul a{
+    color: aliceblue;
+}
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.3); 
+    z-index: -1;
+}
+
+
+h1 {
+    background-color: rgb(111, 210, 177);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.myUni {
+    color: rgb(214, 214, 228);
+    font-size: 18px;
+}
+
+
+#head2 {
+    color: darkgreen;
+   
+}
+
+h2::first-line {
+    font-size: 28px;
+}
+.bio img{
+   padding-right: 16px;
+    height: 100px;
+    width: 100px;
+    float: left;
+    flex-wrap: wrap;
+}
+
+img[alt="quaid-e-azam-university-logo.png"] {
+    border: 5px solid blue;
+    padding: 10px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 12px;
+    width: 120px;
+    height: auto;
+    
+}
+
+
+ol li {
+    color: darkred;
+    padding: 5px;
+}
+
+ul li {
+    color: purple;
+    padding: 5px;
+}
+
+li:hover {
+    background-color: #ddd;
+   
+}
+
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+a:hover {
+    color: red;
+}
+a[href^="https"] {
+    background-color: rgb(71, 132, 224);
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+
+p::first-letter {
+    font-size: 22px;
+    color: blue;
+}
+
+section {
+    border: 2px solid #ccc;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+.sports {
+    max-height: 150px;
+    width: 95%;
+    object-fit: cover;
+}
+.contact{
+    border: 2px solid #ccc;
+    margin: 50px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.8)
+
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color: rgb(111, 210, 177);
+    color: white;
+}
+
+th, td {
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(240, 240, 240, 0.8);
+}
+
+tbody tr:hover {
+    background-color: rgba(111, 210, 177, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+th {
+    font-weight: bold;
+}
+
+
+
+footer{
+    
+    margin-left: 50%;
+    height: 200px;
+    width: 200px;
+}
+
+footer a{
+    font-size: 20px;
+    color: purple;
+}
+.container{
+    display:grid;
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+   
+}
+
+.sbio{
+     display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+}
+.flexbox{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.det{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+}
+.edu{
+      display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+}
+.spo{
+      display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.con{
+      display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.for{
+      display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+
+ @media (min-width: 992px) {
+   main{
+    grid-template-columns: repeat(3,1fr);
+
+   }
+   .flexbox{
+    grid-template-columns: repeat(3,1fr);
+   }
+   nav ul{
+    gap: 40px;
+   }
+   }
+@media (min-width: 600px) and  (max-width: 991px) {
+   main{
+    grid-template-columns: repeat(2,1fr);
+
+   }
+   .flexbox{
+    grid-template-columns: repeat(2,1fr);
+   }
+   nav ul{
+    gap: 30px;
+   }
+}
